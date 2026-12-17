@@ -64,6 +64,7 @@ ___
 An automatic download script is provided:
 ```bash
 git clone https://github.com/uulm-mrm/semantic_spray_dataset.git
+cd semantic_spray_dataset
 bash download.sh
 ```
 For the manual download of the data, a guide is also provided [here](docs/manual_download.md).
